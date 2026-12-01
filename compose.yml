@@ -5,7 +5,7 @@ name: patch-and-pantry
 services:
 
   proxy:
-    image: traefik:v3.7
+    image: traefik:v3.8
     volumes:
       # Add Docker as a mounted volume, so that Traefik can read the labels of other services
       - /var/run/docker.sock:/var/run/docker.sock:ro
@@ -36,7 +36,7 @@ services:
       - POSTGRES_DB=app
 
   redis:
-    image: redis:7-alpine
+    image: redis:8-alpine
     healthcheck:
       test: ["CMD", "redis-cli", "ping"]
       interval: 10s

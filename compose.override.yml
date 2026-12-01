@@ -1,7 +1,7 @@
 services:
 
   proxy:
-    image: traefik:v3.7
+    image: traefik:v3.8
     ports:
       - "80:80"
       - "8090:8080"
@@ -81,7 +81,7 @@ services:
   # Local trace viewer for the agents' OpenTelemetry spans (dev only).
   # UI and OTLP/HTTP collector on :6006, OTLP/gRPC on :4317.
   phoenix:
-    image: arizephoenix/phoenix:version-20.27.0
+    image: arizephoenix/phoenix:version-22.0.1
     ports:
       - "6006:6006"
       - "4317:4317"
